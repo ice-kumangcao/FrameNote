@@ -1,0 +1,32 @@
+.DS_Store
+.build/
+.swiftpm/
+dist/
+xcuserdata/
+
+# 本机开发设置和生成文件
+.idea/
+.vscode/
+*.xcuserstate
+*.xcworkspace/
+DerivedData/
+generated_images/
+*.framenote
+*.log
+*.local.md
+/AGENTS.md
+/TODO.md
+/*-art.md
+/Resources/Art/
+
+# 凭证与本地配置
+.env
+.env.*
+!.env.example
+*.p12
+*.pfx
+*.pem
+*.key
+*.cer
+*.mobileprovision
+*.provisionprofile
