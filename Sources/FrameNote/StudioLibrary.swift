@@ -10,8 +10,13 @@ enum Shelf: String, CaseIterable {
 
 private func artworkURL(_ filename: String) -> URL {
     if let file = Bundle.main.url(forResource:filename, withExtension:"png", subdirectory:"Art") { return file }
+    #if DEBUG
     return URL(fileURLWithPath:#filePath).deletingLastPathComponent().deletingLastPathComponent()
         .deletingLastPathComponent().appendingPathComponent("Resources/Art/\(filename).png")
+    #else
+    // 发布包只查找随应用分发的素材，避免把构建机路径写入可执行文件。
+    return Bundle.main.bundleURL.appendingPathComponent("Contents/Resources/Art/\(filename).png")
+    #endif
 }
 
 enum BuiltinFrame: String, CaseIterable, Sendable {
