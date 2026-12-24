@@ -2,6 +2,11 @@
 
 FrameNote 是一款 macOS 照片编辑工具，目标是让你在 Mac 上快速把日常照片做成适合分享或冲印的成品，同时保留原片。
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/editor-dark.png">
+  <img alt="FrameNote 照片编辑界面，左侧为拍立得相框和文字效果，右侧为滤镜与调色面板" src="docs/screenshots/editor-light.png">
+</picture>
+
 ## 主要功能
 
 - **修图**　裁剪、调色和局部修饰。
